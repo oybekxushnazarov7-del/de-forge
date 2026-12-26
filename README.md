@@ -1,2 +1,25 @@
-# de-forge
-Daily data engineering practice in T-SQL and Python
+# DE Forge: data engineering practice log
+
+Hands-on practice in **T-SQL (SQL Server)** and **Python**, built up day by day.
+
+Every file in this repository is a solution I wrote on [DE Forge](https://oybekxushnazarov7-del.github.io/de-forge-site/). SQL solutions are checked against a reference result on a real SQL Server database, and Python solutions against automated tests, before they land here.
+
+## Progress
+
+| Day | Focus | SQL | Python | Last solved |
+|-----|-------|-----|--------|-------------|
+| 00 | Workshop setup | 0 / 2 | 1 / 1 | 2026-12-27 |
+
+**Total:** 1 task solved, 0.0 hours of focused practice, 1 active day.
+
+## Topics covered so far
+
+**Python:** functions and f-strings.
+
+## How this repository is organised
+
+- `day-NN-topic/sql/` holds the T-SQL solutions, one file per task.
+- `day-NN-topic/python/` holds the Python solutions, one file per task.
+- Each file starts with the task title, its topic and the date it was solved.
+
+The practice database models a fictional Uzbek super-app (marketplace, payments and HR) with about 48,000 rows.
