@@ -1,0 +1,224 @@
+{
+ "version": 2,
+ "days": [
+  {
+   "n": 0,
+   "id": "d00",
+   "slug": "workshop-setup",
+   "title": "Workshop setup",
+   "ready": true,
+   "summary": "Check Python, connect SQL Server, build the practice database and connect GitHub.",
+   "file": "day00.json"
+  },
+  {
+   "n": 1,
+   "id": "d01",
+   "slug": "select-and-python-core",
+   "title": "Filtering rows and core Python",
+   "sql": "SELECT, WHERE, ORDER BY, TOP, NULL, CASE",
+   "py": "strings, lists, loops, functions",
+   "ready": true,
+   "file": "day01.json"
+  },
+  {
+   "n": 2,
+   "id": "d02",
+   "slug": "aggregation-and-collections",
+   "title": "Aggregation and collections",
+   "sql": "GROUP BY, HAVING, conditional sums, first joins",
+   "py": "dicts, sets, comprehensions, sorting",
+   "ready": true,
+   "file": "day02.json"
+  },
+  {
+   "n": 3,
+   "id": "d03",
+   "slug": "joins-and-text-parsing",
+   "title": "Joins in depth and text parsing",
+   "sql": "LEFT, FULL and self joins, anti joins, fan-out traps",
+   "py": "string parsing, regular expressions, datetime",
+   "ready": true,
+   "file": "day03.json"
+  },
+  {
+   "n": 4,
+   "id": "d04",
+   "slug": "subqueries-ctes-functions",
+   "title": "Subqueries, CTEs and solid functions",
+   "sql": "subqueries, EXISTS, CTEs, set operators",
+   "py": "arguments, scope, closures, exceptions",
+   "ready": true,
+   "file": "day04.json"
+  },
+  {
+   "n": 5,
+   "id": "d05",
+   "slug": "window-functions-1-and-files",
+   "title": "Window functions I and files",
+   "sql": "ROW_NUMBER, RANK, top N per group, deduplication",
+   "py": "CSV, JSON, pathlib, context managers",
+   "ready": true,
+   "file": "day05.json"
+  },
+  {
+   "n": 6,
+   "id": "d06",
+   "slug": "window-functions-2-and-toolbox",
+   "title": "Window functions II and the collections toolbox",
+   "sql": "LAG, LEAD, running totals, frames, NTILE",
+   "py": "Counter, defaultdict, deque, generators",
+   "ready": true,
+   "file": "day06.json"
+  },
+  {
+   "n": 7,
+   "id": "d07",
+   "slug": "dates-strings-and-classes",
+   "title": "Dates, strings and classes",
+   "sql": "date math, calendars, STRING_AGG, safe conversion",
+   "py": "classes, dataclasses, special methods",
+   "ready": true,
+   "file": "day07.json"
+  },
+  {
+   "n": 8,
+   "id": "d08",
+   "slug": "changing-data-and-algorithms",
+   "title": "Changing data and algorithm patterns",
+   "sql": "INSERT, UPDATE, DELETE, MERGE, OUTPUT, temp tables",
+   "py": "hash maps, stacks, sliding windows, binary search",
+   "ready": true,
+   "file": "day08.json"
+  },
+  {
+   "n": 9,
+   "id": "d09",
+   "slug": "analytical-patterns-and-pandas-1",
+   "title": "Analytical patterns and pandas I",
+   "sql": "gaps and islands, cohorts, funnels, pivots, recursive CTEs",
+   "py": "DataFrames, filtering, groupby, merge",
+   "ready": true,
+   "file": "day09.json"
+  },
+  {
+   "n": 10,
+   "id": "d10",
+   "slug": "programmable-sql-and-pandas-2",
+   "title": "Programmable SQL and pandas II",
+   "sql": "views, procedures, functions, TRY...CATCH, dynamic SQL",
+   "py": "cleaning, dtypes, pivot, vectorised thinking",
+   "ready": true,
+   "file": "day10.json"
+  },
+  {
+   "n": 11,
+   "id": "d11",
+   "slug": "data-quality-and-etl",
+   "title": "Data quality and ETL",
+   "sql": "profiling, mapping tables, reconciliation, watermarks",
+   "py": "batched inserts, transactions, keyset reads, upserts",
+   "ready": true,
+   "file": "day11.json"
+  },
+  {
+   "n": 12,
+   "id": "d12",
+   "slug": "indexes-and-code-quality",
+   "title": "Indexes and code quality",
+   "sql": "nonclustered and filtered indexes, SARGability, reading plans",
+   "py": "decorators, test cases, dataclasses, context managers",
+   "ready": true,
+   "file": "day12.json"
+  },
+  {
+   "n": 13,
+   "id": "d13",
+   "slug": "transactions-and-classics",
+   "title": "Transactions and interview classics",
+   "sql": "transactions, rollback, classic interview queries",
+   "py": "iterators, memory-friendly processing, interview classics",
+   "ready": true,
+   "file": "day13.json"
+  },
+  {
+   "n": 14,
+   "id": "d14",
+   "slug": "junior-final",
+   "title": "Junior final",
+   "sql": "timed mock interview",
+   "py": "timed mock interview and a small end-to-end pipeline",
+   "ready": true,
+   "file": "day14.json"
+  },
+  {
+   "n": 15,
+   "id": "d15",
+   "slug": "advanced-querying",
+   "title": "Advanced querying",
+   "sql": "APPLY, ROLLUP, JSON, forward fill, basket analysis",
+   "py": "generators at scale, heaps, external sorting, caching",
+   "ready": true,
+   "file": "day15.json"
+  },
+  {
+   "n": 16,
+   "id": "d16",
+   "slug": "performance-tuning",
+   "title": "Performance tuning",
+   "sql": "covering indexes, one-pass rewrites, batched deletes, parameter sniffing",
+   "py": "timing code, vectorisation, chunked reads, as-of joins",
+   "ready": true,
+   "file": "day16.json"
+  },
+  {
+   "n": 17,
+   "id": "d17",
+   "slug": "concurrency",
+   "title": "Concurrency",
+   "sql": "lost updates, work queues, optimistic locking, idempotency, deadlocks",
+   "py": "asyncio: concurrency limits, timeouts, retries, queues",
+   "ready": true,
+   "file": "day17.json"
+  },
+  {
+   "n": 18,
+   "id": "d18",
+   "slug": "warehouse-modelling",
+   "title": "Warehouse modelling",
+   "sql": "star schemas, SCD type 2, date dimensions, fact loads",
+   "py": "change detection, SCD type 2 logic, as-of lookups",
+   "ready": true,
+   "file": "day18.json"
+  },
+  {
+   "n": 19,
+   "id": "d19",
+   "slug": "production-python",
+   "title": "Production Python",
+   "sql": "anomaly checks, freshness monitoring, partitioning, columnstore",
+   "py": "API pagination, retries, validation, checkpoints, logging",
+   "ready": true,
+   "file": "day19.json"
+  },
+  {
+   "n": 20,
+   "id": "d20",
+   "slug": "pipeline-project",
+   "title": "Pipeline project",
+   "sql": "watermarks, audit tables, PostgreSQL differences",
+   "py": "DAG order, error isolation, backfills, an incremental pipeline",
+   "ready": true,
+   "file": "day20.json"
+  },
+  {
+   "n": 21,
+   "id": "d21",
+   "slug": "middle-final",
+   "title": "Middle final",
+   "sql": "hard timed queries, warehouse design interview",
+   "py": "timed problems and the question bank",
+   "ready": true,
+   "file": "day21.json"
+  }
+ ]
+}
