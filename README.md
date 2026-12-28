@@ -9,15 +9,15 @@ Every file in this repository is a solution I wrote on [DE Forge](https://oybekx
 | Day | Focus | SQL | Python | Last solved |
 |-----|-------|-----|--------|-------------|
 | 00 | Workshop setup | 2 / 2 | 1 / 1 | 2026-12-29 |
-| 01 | Filtering rows and core Python | 1 / 16 | 0 / 11 | 2026-12-29 |
+| 01 | Filtering rows and core Python | 1 / 16 | 1 / 11 | 2026-12-29 |
 
-**Total:** 4 tasks solved, 0.3 hours of focused practice, 3 active days.
+**Total:** 5 tasks solved, 0.6 hours of focused practice, 3 active days.
 
 ## Topics covered so far
 
 | Day | SQL | Python |
 |-----|-----|--------|
-| 01 | SELECT, WHERE, ORDER BY, TOP, NULL, CASE |  |
+| 01 | SELECT, WHERE, ORDER BY, TOP, NULL, CASE | strings, lists, loops, functions |
 
 ## How this repository is organised
 
