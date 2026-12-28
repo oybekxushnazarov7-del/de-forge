@@ -8,9 +8,9 @@ Every file in this repository is a solution I wrote on [DE Forge](https://oybekx
 
 | Day | Focus | SQL | Python | Last solved |
 |-----|-------|-----|--------|-------------|
-| 00 | Workshop setup | 1 / 2 | 1 / 1 | 2026-12-28 |
+| 00 | Workshop setup | 2 / 2 | 1 / 1 | 2026-12-29 |
 
-**Total:** 2 tasks solved, 0.2 hours of focused practice, 2 active days.
+**Total:** 3 tasks solved, 0.2 hours of focused practice, 3 active days.
 
 ## How this repository is organised
 
