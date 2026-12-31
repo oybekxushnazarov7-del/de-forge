@@ -11,7 +11,7 @@ Every file in this repository is a solution I wrote on [DE Forge](https://oybekx
 | 00 | Workshop setup | 2 / 2 | 1 / 1 | 2026-12-29 |
 | 01 | Filtering rows and core Python | 2 / 16 | 5 / 11 | 2026-12-31 |
 
-**Total:** 10 tasks solved, 1.0 hours of focused practice, 4 active days.
+**Total:** 10 tasks solved, 1.1 hours of focused practice, 4 active days.
 
 ## Topics covered so far
 

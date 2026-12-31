@@ -8,7 +8,6 @@ Solved : 2026-12-31 on DE Forge (passed 6 automated tests)
 def display_name(first, last):
     first = first.strip().capitalize()
     last = last.strip()
-    
     if not last:
         return first
-    return f"{first} {last[0].upper()}."
+    return f"{first} {last[:1].upper()}."
